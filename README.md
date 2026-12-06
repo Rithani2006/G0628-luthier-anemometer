@@ -1,0 +1,39 @@
+# Luthier Anemometer
+### A 2D Mechanical Acoustic Adventure Puzzle Game
+
+Built for a college World Record Event using **HTML5**, **CSS3**, **JavaScript**, and **Phaser 3**.
+
+## Project File Structure
+- `index.html` — Game webpage, Main Menu, Level Selection, HUD, and Victory Screen
+- `style.css` — Steampunk brass/wood styling, analog dial gauges, and responsive layout
+- `levels.js` — All 4 workshop level layouts, wind-speed math, and level unlock progression
+- `game.js` — Phaser 3 scenes, animated player, rotating anemometers, friction switch, musical strings, and Web Audio sound effects
+- `main.js` — Phaser setup, button wiring, and live analog gauge updates
+- `assets/` — Local `phaser.min.js` library and `workshop-crest.svg` emblem
+- `README.md` — Beginner instructions to run and play
+
+## How to Run Locally
+
+### Option 1: Double-Click `index.html`
+Because the game uses standard `<script>` tags and a local copy of Phaser 3 inside `assets/`, you can simply double-click `index.html` to open it in Chrome, Edge, or Firefox.
+
+### Option 2: Local Web Server (Recommended)
+1. Open a terminal inside the `Luthier Anemometer` folder.
+2. Run:
+   ```bash
+   python -m http.server 8080
+   ```
+3. Open your browser to `http://localhost:8080`.
+
+## Controls
+- **Left / Right Arrow Keys** (or **A / D**): Move left and right
+- **Space** (or **W / Up Arrow**): Jump onto wooden benches
+- **E**: Interact with machines, friction switch, musical strings, and exit door
+- **Mouse**: Click directly on machines or use the calibration sliders and buttons
+- **ESC**: Pause / Resume
+
+## Four Levels
+1. **Level 1 — The First Wind Machine (Easy)**: Rotate the bench anemometer until the analog gauge reads `55 kt`.
+2. **Level 2 — The Tower of Equal Winds (Medium)**: Climb the workshop benches and equalize all 3 anemometers to `50 kt`.
+3. **Level 3 — The Friction Chamber (Hard)**: Switch between `ZERO FRICTION` (fast spin) and `HIGH FRICTION` (slow, precise control) to brake all 3 rotors at their target angles (`90°`, `180°`, `270°`).
+4. **Level 4 — The Final Symphony (Very Hard)**: Equalize and brake 3 anemometers to `60 kt` using friction modes AND tune all 3 musical strings into their green harmonic tension ranges!
