@@ -967,6 +967,29 @@ body {
   }
 }
 
+@media (max-width: 480px) {
+  .title-actions .brass-btn {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+  }
+  .hud-topbar {
+    gap: 6px;
+  }
+  .hud-stat {
+    min-width: 58px;
+    padding: 3px 6px;
+  }
+  .analog-svg {
+    width: 64px;
+    height: 48px;
+  }
+  .touch-btn {
+    width: 44px;
+    height: 40px;
+  }
+}
+
 /* Custom Steampunk Brass Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
