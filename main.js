@@ -469,6 +469,9 @@ document.addEventListener('keydown', function (e) {
       soundFX.playClick();
       activeScene.restartLevel();
     }
+  } else if (e.key === 'm' || e.key === 'M') {
+    soundFX.toggleMute();
+    refreshSoundLabels();
   }
 });
 
