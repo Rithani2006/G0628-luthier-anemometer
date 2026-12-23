@@ -1253,8 +1253,12 @@ GameScene.prototype.update = function (time, delta) {
   if (triggerE && near) {
     soundFX.ensureContext();
     if (near.type === 'door') {
-      if (this.door.unlocked) this.tryEnterDoor();
-      else this.showToast('Exit is locked! Complete all workshop puzzles first.', '#ff8e7e', 0xe05a47);
+      if (this.door.unlocked) {
+        this.tryEnterDoor();
+      } else {
+        this.cameras.main.shake(140, 0.004);
+        this.showToast('Exit is locked! Complete all workshop puzzles first.', '#ff8e7e', 0xe05a47);
+      }
     } else if (near.type === 'friction') {
       this.toggleFrictionMode();
       openMachinePanel('friction', near.entity);
