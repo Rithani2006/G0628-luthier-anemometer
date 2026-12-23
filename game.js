@@ -724,6 +724,12 @@ function createDoorEntity(scene, x, y, onEnter) {
   };
 
   var hit = scene.add.zone(0, -10, 86, 130).setInteractive({ useHandCursor: true });
+  hit.on('pointerover', function () {
+    if (door.unlocked) container.setScale(1.03);
+  });
+  hit.on('pointerout', function () {
+    container.setScale(1);
+  });
   hit.on('pointerdown', function () {
     if (door.unlocked && onEnter) onEnter();
   });
