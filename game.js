@@ -63,6 +63,14 @@ var soundFX = {
     }, 520);
   },
 
+  setVolume: function (level) {
+    var clamped = Math.max(0, Math.min(1, Number(level)));
+    if (this.masterGain && this.ctx) {
+      this.masterGain.gain.setTargetAtTime(this.enabled ? clamped : 0, this.ctx.currentTime, 0.05);
+    }
+    return clamped;
+  },
+
   stopAmbient: function () {
     if (this.ambientTimer) {
       clearInterval(this.ambientTimer);
