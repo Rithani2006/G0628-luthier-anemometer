@@ -1019,3 +1019,13 @@ body {
   background: var(--brass-light);
 }
 
+
+.pause-shortcuts-note {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  color: var(--parchment-dim);
+}
+
+.pause-shortcuts-note strong {
+  color: var(--brass-light);
+}
