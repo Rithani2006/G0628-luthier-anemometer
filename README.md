@@ -49,3 +49,7 @@ Because the game uses standard `<script>` tags and a local copy of Phaser 3 insi
 - **Level 2**: Jump up the tiered benches and equalize all 3 anemometers to `50 kt`.
 - **Level 3**: Use `ZERO FRICTION` to move rotors quickly near `90°`, `180°`, and `270°`, then switch to `HIGH FRICTION` and press **Engage Brake Pin**.
 - **Level 4**: Lock all 3 anemometers at `60 kt` using braking, then tune the 3 soundboard strings into `42–52 N`, `60–70 N`, and `78–88 N`.
+
+## Release
+- **Version**: `v1.0.0` — College World Record Event Edition
+- **Total Levels**: 4 playable chambers with sequential progression, star ratings, analog gauges, friction modes, string tension tuning, and procedural Web Audio sound.
