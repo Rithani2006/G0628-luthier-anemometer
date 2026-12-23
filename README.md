@@ -43,3 +43,9 @@ Because the game uses standard `<script>` tags and a local copy of Phaser 3 insi
 - **`M`** — Mute / unmute all workshop sound effects and ambient music
 - **`ESC`** — Pause / resume the game
 - **Sound not playing?** Click anywhere in the game window once (browsers block audio until the first user click).
+
+## Level-by-Level Tips
+- **Level 1**: Match the single bench anemometer to `55 kt` (green dial marker).
+- **Level 2**: Jump up the tiered benches and equalize all 3 anemometers to `50 kt`.
+- **Level 3**: Use `ZERO FRICTION` to move rotors quickly near `90°`, `180°`, and `270°`, then switch to `HIGH FRICTION` and press **Engage Brake Pin**.
+- **Level 4**: Lock all 3 anemometers at `60 kt` using braking, then tune the 3 soundboard strings into `42–52 N`, `60–70 N`, and `78–88 N`.
