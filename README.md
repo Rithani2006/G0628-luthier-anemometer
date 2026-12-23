@@ -37,3 +37,9 @@ Because the game uses standard `<script>` tags and a local copy of Phaser 3 insi
 2. **Level 2 — The Tower of Equal Winds (Medium)**: Climb the workshop benches and equalize all 3 anemometers to `50 kt`.
 3. **Level 3 — The Friction Chamber (Hard)**: Switch between `ZERO FRICTION` (fast spin) and `HIGH FRICTION` (slow, precise control) to brake all 3 rotors at their target angles (`90°`, `180°`, `270°`).
 4. **Level 4 — The Final Symphony (Very Hard)**: Equalize and brake 3 anemometers to `60 kt` using friction modes AND tune all 3 musical strings into their green harmonic tension ranges!
+
+## Keyboard Shortcuts & Troubleshooting
+- **`R`** — Quick restart the current level
+- **`M`** — Mute / unmute all workshop sound effects and ambient music
+- **`ESC`** — Pause / resume the game
+- **Sound not playing?** Click anywhere in the game window once (browsers block audio until the first user click).
