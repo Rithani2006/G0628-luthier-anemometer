@@ -128,7 +128,7 @@ var WORKSHOP_LEVELS = [
     difficulty: 'Easy',
     difficultyClass: 'diff-easy',
     description: 'Calibrate your first Soundboard-Fret Anemometer to 55 kt to open the door.',
-    hint: 'Use Left/Right Arrows to walk, Space to jump, and E (or click machine) to tune Wind Speed to 55 kt!',
+    hint: 'Move with Left/Right (or A/D), jump with Space, press E or click the machine to match 55 kt!',
     playerSpawn: { x: 140, y: 540 },
     door: { x: 1140, y: 540 },
     targetWind: 55,
