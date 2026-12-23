@@ -86,6 +86,18 @@ function refreshSoundLabels() {
   if (pauseBtn) pauseBtn.textContent = text;
 }
 
+function refreshTitleProgressBadge() {
+  var save = loadProgress();
+  var totalScore = 0;
+  for (var k in save.bestScores) {
+    totalScore += Number(save.bestScores[k] || 0);
+  }
+  var clearedEl = document.getElementById('title-cleared');
+  var scoreEl = document.getElementById('title-best-score');
+  if (clearedEl) clearedEl.textContent = save.completedLevels.length + ' / 4';
+  if (scoreEl) scoreEl.textContent = String(totalScore);
+}
+
 /* --------------------------------------------------------------------------
    LEVEL SELECTION CARDS
    -------------------------------------------------------------------------- */
@@ -435,12 +447,16 @@ onButtonClick('btn-level-select', function () {
 onButtonClick('btn-instructions', function () { openModal('modal-instructions'); });
 onButtonClick('btn-close-instructions', function () { closeModal('modal-instructions'); });
 
-onButtonClick('btn-title-sound', function () { soundFX.toggleMute(); refreshSoundLabels(); });
-onButtonClick('btn-hud-sound', function () { soundFX.toggleMute(); refreshSoundLabels(); });
-onButtonClick('btn-pause-sound', function () { soundFX.toggleMute(); refreshSoundLabels(); });
+onButtonClick('btn-title-sound', function () { soundFX.toggleMute(); refreshSoundLabels();
+refreshTitleProgressBadge(); });
+onButtonClick('btn-hud-sound', function () { soundFX.toggleMute(); refreshSoundLabels();
+refreshTitleProgressBadge(); });
+onButtonClick('btn-pause-sound', function () { soundFX.toggleMute(); refreshSoundLabels();
+refreshTitleProgressBadge(); });
 
 onButtonClick('btn-levels-back', function () {
   showScreen('screen-title');
+  refreshTitleProgressBadge();
   switchPhaserScene('TitleScene');
 });
 
@@ -513,6 +529,7 @@ onButtonClick('btn-vic-levels', function () {
 });
 onButtonClick('btn-vic-title', function () {
   showScreen('screen-title');
+  refreshTitleProgressBadge();
   switchPhaserScene('TitleScene');
 });
 
@@ -632,4 +649,5 @@ if (touchInteract) {
 }
 
 refreshSoundLabels();
+refreshTitleProgressBadge();
 
