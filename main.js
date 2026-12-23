@@ -117,8 +117,15 @@ function renderLevelCards() {
       var card = document.createElement('div');
       card.className = 'level-card' + (unlocked ? '' : ' locked');
 
+      var earnedStars = '';
+      if (completed && bestTime !== undefined) {
+        var sCount = calculateStarRating(lvl.number, bestTime);
+        for (var st = 0; st < 3; st++) {
+          earnedStars += st < sCount ? '★' : '☆';
+        }
+      }
       var status = completed
-        ? 'Best: ' + (bestScore || 0) + ' pts (' + formatTime(bestTime || 0) + ')'
+        ? earnedStars + ' Best: ' + (bestScore || 0) + ' pts (' + formatTime(bestTime || 0) + ')'
         : unlocked
           ? 'Unlocked & Ready'
           : 'Locked — Clear Level ' + (lvl.number - 1);
