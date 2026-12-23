@@ -460,7 +460,19 @@ onButtonClick('btn-level-select', function () {
 onButtonClick('btn-instructions', function () { openModal('modal-instructions'); });
 onButtonClick('btn-close-instructions', function () { closeModal('modal-instructions'); });
 
-onButtonClick('btn-title-sound', function () { soundFX.toggleMute(); refreshSoundLabels();
+onButtonClick('btn-title-sound', function () { soundFX.toggleMute(); // Global keyboard shortcuts: R to restart level, M to mute/unmute sound
+document.addEventListener('keydown', function (e) {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === 'r' || e.key === 'R') {
+    if (activeScene && !activeScene.levelFinished && !activeScene.isPaused) {
+      soundFX.ensureContext();
+      soundFX.playClick();
+      activeScene.restartLevel();
+    }
+  }
+});
+
+refreshSoundLabels();
 refreshTitleProgressBadge(); });
 onButtonClick('btn-hud-sound', function () { soundFX.toggleMute(); refreshSoundLabels();
 refreshTitleProgressBadge(); });
