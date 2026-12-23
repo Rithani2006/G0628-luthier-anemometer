@@ -474,8 +474,11 @@ onButtonClick('btn-levels-back', function () {
 });
 
 onButtonClick('btn-reset-progress', function () {
-  resetAllProgress();
-  renderLevelCards();
+  if (window.confirm('Reset all saved level progress, best scores, and times?')) {
+    resetAllProgress();
+    refreshTitleProgressBadge();
+    renderLevelCards();
+  }
 });
 
 onButtonClick('hud-friction-btn', function () {
