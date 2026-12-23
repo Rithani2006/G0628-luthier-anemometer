@@ -501,7 +501,16 @@ body {
 }
 
 .stat-value.locked { color: var(--crimson); }
-.stat-value.unlocked { color: var(--emerald); }
+.stat-value.unlocked {
+  color: var(--emerald);
+  text-shadow: 0 0 8px rgba(56, 217, 150, 0.7);
+  animation: doorReadyPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes doorReadyPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.78; transform: scale(1.06); }
+}
 
 .hud-btn {
   cursor: pointer;
