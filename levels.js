@@ -38,6 +38,22 @@ function formatTime(totalSeconds) {
   return minutes + ':' + seconds;
 }
 
+/**
+ * Awards 1 to 3 brass stars based on completion time for each level.
+ */
+function calculateStarRating(levelNum, timeSec) {
+  var thresholds = {
+    1: { three: 35, two: 75 },
+    2: { three: 70, two: 130 },
+    3: { three: 95, two: 170 },
+    4: { three: 130, two: 240 }
+  };
+  var target = thresholds[levelNum] || { three: 60, two: 120 };
+  if (timeSec <= target.three) return 3;
+  if (timeSec <= target.two) return 2;
+  return 1;
+}
+
 /* ==========================================================================
    PLAYER PROGRESS STORAGE (LEVEL 1 -> 2 -> 3 -> 4)
    ========================================================================== */
