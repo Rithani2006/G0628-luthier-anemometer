@@ -392,7 +392,13 @@ function closeMachinePanel() {
 
 function showLevelCompleteModal(levelNum, score, timeSec) {
   closeMachinePanel();
+  var stars = calculateStarRating(levelNum, timeSec);
+  var starText = '';
+  for (var s = 0; s < 3; s++) {
+    starText += s < stars ? '★' : '☆';
+  }
   document.getElementById('lc-title').textContent = 'Level ' + levelNum + ' Completed!';
+  document.getElementById('lc-stars').textContent = starText;
   document.getElementById('lc-time').textContent = formatTime(timeSec);
   document.getElementById('lc-score').textContent = String(score);
   document.getElementById('btn-lc-next').textContent =

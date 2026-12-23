@@ -943,6 +943,14 @@ body {
   font-family: "Courier New", monospace;
 }
 
+.star-rating {
+  font-size: 1.7rem;
+  letter-spacing: 6px;
+  color: #ffd166;
+  text-shadow: 0 0 12px rgba(255, 209, 102, 0.5);
+  margin: 4px 0 8px;
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1120px) {
   .hud-controls-hint { display: none; }
