@@ -649,6 +649,12 @@ function createStringEntity(scene, config, onSelect) {
   };
 
   var hit = scene.add.zone(0, 0, 56, 140).setInteractive({ useHandCursor: true });
+  hit.on('pointerover', function () {
+    container.setScale(1.05);
+  });
+  hit.on('pointerout', function () {
+    container.setScale(1);
+  });
   hit.on('pointerdown', function () {
     onSelect(strObj);
   });
