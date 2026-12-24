@@ -307,7 +307,7 @@ var WORKSHOP_LEVELS = [
     difficulty: 'Very Hard',
     difficultyClass: 'diff-very-hard',
     description: 'Equalize 3 anemometers to 60 kt, master friction braking, and tune all 3 musical strings!',
-    hint: 'Lock all 3 Anemometers at 60 kt (use Friction Mode) AND tune all 3 Strings into their green range!',
+    hint: 'Brake all 3 Anemometers at 60 kt (use Friction Mode) AND tune all 3 Harp Strings into green range!',
     playerSpawn: { x: 100, y: 540 },
     door: { x: 1175, y: 540 },
     targetWind: 60,
