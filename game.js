@@ -175,6 +175,13 @@ var soundFX = {
     }
   },
 
+  playBrakeLock: function () {
+    var ctx = this.ensureContext();
+    if (!ctx) return;
+    this._playTick(ctx.currentTime, 310, 0.14);
+    this._playTone(220, 0.1, 'square', 0.05, ctx.currentTime + 0.02);
+  },
+
   playError: function () {
     var ctx = this.ensureContext();
     if (!ctx) return;
