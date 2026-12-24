@@ -502,3 +502,10 @@ function getRemainingLevelsCount() {
   var data = loadProgress();
   return Math.max(0, WORKSHOP_LEVELS.length - data.completedLevels.length);
 }
+
+/**
+ * Returns the readable difficulty label for a specific level.
+ */
+function getLevelDifficultyLabel(levelNum) {
+  return getLevelByNumber(levelNum).difficulty;
+}
