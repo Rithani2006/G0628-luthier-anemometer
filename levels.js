@@ -516,3 +516,10 @@ function getLevelDifficultyLabel(levelNum) {
 function isAllLevelsComplete() {
   return getRemainingLevelsCount() === 0;
 }
+
+/**
+ * Returns the next level number, or null if already on the final level.
+ */
+function getNextLevelNumber(currentLevel) {
+  return currentLevel < WORKSHOP_LEVELS.length ? currentLevel + 1 : null;
+}
