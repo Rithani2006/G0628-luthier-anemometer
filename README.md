@@ -53,3 +53,10 @@ Because the game uses standard `<script>` tags and a local copy of Phaser 3 insi
 ## Release
 - **Version**: `v1.0.0` — College World Record Event Edition
 - **Total Levels**: 4 playable chambers with sequential progression, star ratings, analog gauges, friction modes, string tension tuning, and procedural Web Audio sound.
+
+## Star Rating System
+Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on completion time:
+- **Level 1**: 3 stars <= `00:35` | 2 stars <= `01:15`
+- **Level 2**: 3 stars <= `01:10` | 2 stars <= `02:10`
+- **Level 3**: 3 stars <= `01:35` | 2 stars <= `02:50`
+- **Level 4**: 3 stars <= `02:10` | 2 stars <= `04:00`
