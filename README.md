@@ -76,3 +76,8 @@ Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on complet
 ## Browser Compatibility
 - Tested on **Google Chrome**, **Microsoft Edge**, and **Mozilla Firefox**.
 - Runs offline with zero external CDN dependencies (Phaser 3 is bundled inside `assets/phaser.min.js`).
+
+## Future Enhancement Ideas
+- Endless speedrun challenge mode with global leaderboard
+- Additional workshop chambers with wind tunnels and acoustic resonance pipes
+- Optional colorblind-safe gauge palette toggle
