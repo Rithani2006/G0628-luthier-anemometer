@@ -236,7 +236,7 @@ var WORKSHOP_LEVELS = [
     difficulty: 'Hard',
     difficultyClass: 'diff-hard',
     description: 'Switch between HIGH FRICTION and ZERO FRICTION modes to stop rotors at target angles.',
-    hint: 'Switch to ZERO FRICTION to spin rotors fast near target, then HIGH FRICTION to slow down & Engage Brake Pin!',
+    hint: 'Use ZERO FRICTION to spin rotors near target angles, then HIGH FRICTION to slow & Engage Brake Pin!',
     playerSpawn: { x: 120, y: 540 },
     door: { x: 1150, y: 540 },
     targetWind: null,
