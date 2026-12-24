@@ -1147,3 +1147,5 @@ input[type="range"] { cursor: pointer; }
 .friction-pill:not(.zero-mode) { box-shadow: 0 0 10px rgba(255, 184, 77, 0.2); }
 
 .analog-card { transition: border-color 0.15s ease, transform 0.14s ease, box-shadow 0.18s ease; }
+
+.analog-svg { filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6)); }
