@@ -405,3 +405,18 @@ var WORKSHOP_LEVELS = [
   }
 ];
 
+
+/**
+ * Calculates total earned stars across all completed levels (max 12).
+ */
+function getTotalStars() {
+  var data = loadProgress();
+  var total = 0;
+  for (var i = 0; i < data.completedLevels.length; i++) {
+    var lvl = data.completedLevels[i];
+    if (data.bestTimes[lvl] !== undefined) {
+      total += calculateStarRating(lvl, data.bestTimes[lvl]);
+    }
+  }
+  return total;
+}
