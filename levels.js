@@ -470,3 +470,15 @@ function getLevelByNumber(levelNum) {
   }
   return WORKSHOP_LEVELS[0];
 }
+
+/**
+ * Sums the player's best saved scores across all completed levels.
+ */
+function getTotalBestScore() {
+  var data = loadProgress();
+  var total = 0;
+  for (var key in data.bestScores) {
+    total += Number(data.bestScores[key] || 0);
+  }
+  return total;
+}
