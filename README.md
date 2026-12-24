@@ -66,3 +66,9 @@ Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on complet
 - ARIA labels on main menu and HUD action controls
 - `prefers-reduced-motion` support for reduced animations
 - Touch-friendly movement controls on narrow/mobile screens
+
+## Tech Stack
+- **HTML5** — Semantic structure and SVG analog dial gauges
+- **CSS3** — Steampunk theme, responsive breakpoints, custom brass scrollbars
+- **JavaScript (ES5/Beginner-Friendly)** — Game logic, physics, Web Audio synthesis
+- **Phaser 3.80.1** — 2D game rendering, Arcade Physics, scenes, and particle effects
