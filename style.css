@@ -1029,3 +1029,13 @@ body {
 .pause-shortcuts-note strong {
   color: var(--brass-light);
 }
+
+/* Subtle fade-in for full-screen overlays */
+.overlay-screen.active {
+  animation: overlayFadeIn 0.24s ease-out;
+}
+
+@keyframes overlayFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
