@@ -428,6 +428,8 @@ function showVictoryScreen() {
   document.getElementById('vic-levels').textContent = save.completedLevels.length + ' / 4';
   document.getElementById('vic-score').textContent = String(totalScore);
   document.getElementById('vic-time').textContent = formatTime(totalTime);
+  var starsEl = document.getElementById('vic-stars');
+  if (starsEl) starsEl.textContent = getTotalStars() + ' / 12';
   switchPhaserScene('VictoryScene');
   soundFX.playVictory();
 }
