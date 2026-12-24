@@ -1125,3 +1125,9 @@ body {
   border-color: var(--brass-light);
   box-shadow: 0 0 12px rgba(242, 201, 125, 0.2);
 }
+
+.touch-btn:active {
+  background: var(--brass-mid);
+  color: #1a0f08;
+  transform: scale(0.94);
+}
