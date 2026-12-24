@@ -1039,3 +1039,13 @@ body {
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
+/* Golden harmonic glow on victory crest */
+#screen-victory .crest-logo {
+  animation: victoryCrestPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes victoryCrestPulse {
+  0%, 100% { filter: drop-shadow(0 4px 10px rgba(242, 201, 125, 0.35)); }
+  50% { filter: drop-shadow(0 4px 20px rgba(56, 217, 150, 0.65)); }
+}
