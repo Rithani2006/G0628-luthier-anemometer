@@ -494,3 +494,11 @@ function getTotalBestTime() {
   }
   return total;
 }
+
+/**
+ * Returns how many levels remain uncompleted out of the 4 workshop chambers.
+ */
+function getRemainingLevelsCount() {
+  var data = loadProgress();
+  return Math.max(0, WORKSHOP_LEVELS.length - data.completedLevels.length);
+}
