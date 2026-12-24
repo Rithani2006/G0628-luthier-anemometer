@@ -1107,3 +1107,12 @@ body {
   outline-offset: 4px;
   border-radius: 6px;
 }
+
+.string-row {
+  transition: border-color 0.14s ease, filter 0.14s ease;
+}
+
+.string-row:hover {
+  border-color: var(--brass-light);
+  filter: brightness(1.1);
+}
