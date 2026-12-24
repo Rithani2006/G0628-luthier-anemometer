@@ -436,3 +436,11 @@ function getBestLevelScore(levelNum) {
   var data = loadProgress();
   return Number(data.bestScores[levelNum] || 0);
 }
+
+/**
+ * Returns the saved best time (in seconds) for a level, or null if unfinished.
+ */
+function getBestLevelTime(levelNum) {
+  var data = loadProgress();
+  return data.bestTimes[levelNum] !== undefined ? data.bestTimes[levelNum] : null;
+}
