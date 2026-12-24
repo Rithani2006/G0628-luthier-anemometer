@@ -452,3 +452,11 @@ function isLevelUnlocked(levelNum) {
   var data = loadProgress();
   return levelNum >= 1 && levelNum <= data.unlockedLevel;
 }
+
+/**
+ * Returns true if the player has completed the given level number.
+ */
+function isLevelCompleted(levelNum) {
+  var data = loadProgress();
+  return data.completedLevels.indexOf(levelNum) !== -1;
+}
