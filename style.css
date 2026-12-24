@@ -1143,3 +1143,5 @@ input[type="range"] { cursor: pointer; }
 .friction-pill { transition: border-color 0.2s ease, box-shadow 0.2s ease; }
 
 .friction-pill.zero-mode { box-shadow: 0 0 12px rgba(102, 217, 239, 0.28); }
+
+.friction-pill:not(.zero-mode) { box-shadow: 0 0 10px rgba(255, 184, 77, 0.2); }
