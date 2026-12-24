@@ -168,7 +168,7 @@ var WORKSHOP_LEVELS = [
     difficulty: 'Medium',
     difficultyClass: 'diff-medium',
     description: 'Climb the wooden workshop tiers and match all three anemometers to 50 kt.',
-    hint: 'Jump onto the benches with Space! Adjust all 3 Anemometers until every analog dial reads 50 kt.',
+    hint: 'Jump onto the tiered benches with Space! Tune all 3 Anemometers until every analog dial reads 50 kt.',
     playerSpawn: { x: 120, y: 540 },
     door: { x: 1150, y: 540 },
     targetWind: 50,
