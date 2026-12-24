@@ -175,6 +175,12 @@ var soundFX = {
     }
   },
 
+  playError: function () {
+    var ctx = this.ensureContext();
+    if (!ctx) return;
+    this._playTone(150, 0.16, 'sawtooth', 0.08, ctx.currentTime);
+  },
+
   playVictory: function () {
     var ctx = this.ensureContext();
     if (!ctx) return;
