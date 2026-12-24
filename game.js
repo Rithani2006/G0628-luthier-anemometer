@@ -504,6 +504,12 @@ function createAnemometerEntity(scene, config, onSelect) {
 
   if (onSelect) {
     var hit = scene.add.zone(0, 0, 100, 118).setInteractive({ useHandCursor: true });
+    hit.on('pointerover', function () {
+      container.setScale(1.04);
+    });
+    hit.on('pointerout', function () {
+      container.setScale(1);
+    });
     hit.on('pointerdown', function () {
       onSelect(machine);
     });
