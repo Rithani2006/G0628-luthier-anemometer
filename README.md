@@ -101,3 +101,6 @@ Phaser 3 (`assets/phaser.min.js`) and the crest emblem (`assets/workshop-crest.s
 ## Quick Start
 1. Open `index.html` in Chrome/Edge/Firefox (or run `python -m http.server 8080`).
 2. Click **Play Game** to start Level 1.
+
+---
+*Milestone: 100-commit World Record Event repository completed.*
