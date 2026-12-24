@@ -428,3 +428,11 @@ function getCompletionPercent() {
   var data = loadProgress();
   return Math.round((data.completedLevels.length / WORKSHOP_LEVELS.length) * 100);
 }
+
+/**
+ * Returns the saved best score for a specific level number.
+ */
+function getBestLevelScore(levelNum) {
+  var data = loadProgress();
+  return Number(data.bestScores[levelNum] || 0);
+}
