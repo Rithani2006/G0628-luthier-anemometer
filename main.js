@@ -684,3 +684,5 @@ if (touchInteract) {
 refreshSoundLabels();
 refreshTitleProgressBadge();
 
+
+// End of Luthier Anemometer UI controller
