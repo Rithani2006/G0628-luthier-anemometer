@@ -420,3 +420,11 @@ function getTotalStars() {
   }
   return total;
 }
+
+/**
+ * Returns overall game completion percentage (0 to 100).
+ */
+function getCompletionPercent() {
+  var data = loadProgress();
+  return Math.round((data.completedLevels.length / WORKSHOP_LEVELS.length) * 100);
+}
