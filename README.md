@@ -87,3 +87,7 @@ Created for the **College World Record Event** — *Luthier Anemometer: 2D Mecha
 
 ## Game Goal
 Restore mechanical harmony across all four acoustic workshop chambers and unlock the final exit door.
+
+## Scoring Formula
+- Active puzzle items award **150 pts** each during gameplay.
+- Clearing a level awards `levelNumber × 500 + max(100, 600 - timeSec × 4)`.
