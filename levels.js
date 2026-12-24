@@ -482,3 +482,15 @@ function getTotalBestScore() {
   }
   return total;
 }
+
+/**
+ * Sums the player's best saved completion times across all completed levels.
+ */
+function getTotalBestTime() {
+  var data = loadProgress();
+  var total = 0;
+  for (var key in data.bestTimes) {
+    total += Number(data.bestTimes[key] || 0);
+  }
+  return total;
+}
