@@ -1101,3 +1101,9 @@ body {
   background: rgba(242, 201, 125, 0.22);
   color: #ffffff;
 }
+
+.slider-row input[type="range"]:focus-visible {
+  outline: 2px solid var(--cyan-glow);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
