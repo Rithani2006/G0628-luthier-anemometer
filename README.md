@@ -91,3 +91,6 @@ Restore mechanical harmony across all four acoustic workshop chambers and unlock
 ## Scoring Formula
 - Active puzzle items award **150 pts** each during gameplay.
 - Clearing a level awards `levelNumber × 500 + max(100, 600 - timeSec × 4)`.
+
+## Progress Saving
+Progress, unlocked levels, best scores, and best times are saved automatically in browser `localStorage`.
