@@ -1116,3 +1116,12 @@ body {
   border-color: var(--brass-light);
   filter: brightness(1.1);
 }
+
+.title-progress-badge {
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.title-progress-badge:hover {
+  border-color: var(--brass-light);
+  box-shadow: 0 0 12px rgba(242, 201, 125, 0.2);
+}
