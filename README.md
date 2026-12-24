@@ -97,3 +97,7 @@ Progress, unlocked levels, best scores, and best times are saved automatically i
 
 ## Offline Playability
 Phaser 3 (`assets/phaser.min.js`) and the crest emblem (`assets/workshop-crest.svg`) are bundled locally so the game works completely offline.
+
+## Quick Start
+1. Open `index.html` in Chrome/Edge/Firefox (or run `python -m http.server 8080`).
+2. Click **Play Game** to start Level 1.
