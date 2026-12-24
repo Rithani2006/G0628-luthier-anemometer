@@ -523,3 +523,5 @@ function isAllLevelsComplete() {
 function getNextLevelNumber(currentLevel) {
   return currentLevel < WORKSHOP_LEVELS.length ? currentLevel + 1 : null;
 }
+
+// End of Luthier Anemometer level data & helpers
