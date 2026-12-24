@@ -84,3 +84,6 @@ Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on complet
 
 ## Credits
 Created for the **College World Record Event** — *Luthier Anemometer: 2D Mechanical Acoustic Workshop Adventure*.
+
+## Game Goal
+Restore mechanical harmony across all four acoustic workshop chambers and unlock the final exit door.
