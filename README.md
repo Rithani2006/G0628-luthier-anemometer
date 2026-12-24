@@ -60,3 +60,9 @@ Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on complet
 - **Level 2**: 3 stars <= `01:10` | 2 stars <= `02:10`
 - **Level 3**: 3 stars <= `01:35` | 2 stars <= `02:50`
 - **Level 4**: 3 stars <= `02:10` | 2 stars <= `04:00`
+
+## Accessibility
+- Keyboard focus-visible outlines on interactive buttons
+- ARIA labels on main menu and HUD action controls
+- `prefers-reduced-motion` support for reduced animations
+- Touch-friendly movement controls on narrow/mobile screens
