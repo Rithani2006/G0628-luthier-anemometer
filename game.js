@@ -596,6 +596,12 @@ function createFrictionSwitchEntity(scene, x, y, initialMode, onToggle) {
 
   container.add([pedestal, plate, lever, dome, plaque, plaqueText]);
   var hit = scene.add.zone(0, -10, 90, 96).setInteractive({ useHandCursor: true });
+  hit.on('pointerover', function () {
+    container.setScale(1.05);
+  });
+  hit.on('pointerout', function () {
+    container.setScale(1);
+  });
   hit.on('pointerdown', onToggle);
   container.add(hit);
 
