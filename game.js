@@ -1322,3 +1322,5 @@ GameScene.prototype.update = function (time, delta) {
 
   updateGameplayHUD(this);
 };
+
+// End of Luthier Anemometer game engine (Phaser 3.80.1)
