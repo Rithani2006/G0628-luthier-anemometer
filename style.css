@@ -1068,3 +1068,11 @@ body {
 .tension-btn:active {
   transform: scale(0.95);
 }
+
+.hud-btn {
+  transition: filter 0.12s ease, transform 0.1s ease;
+}
+
+.hud-btn:active {
+  transform: scale(0.96);
+}
