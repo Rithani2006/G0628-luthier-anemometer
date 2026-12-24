@@ -1137,3 +1137,5 @@ body {
 .level-card:not(.locked):hover { box-shadow: 0 10px 26px rgba(242, 201, 125, 0.16); }
 
 .hud-pill:hover { border-color: rgba(242, 201, 125, 0.85); }
+
+input[type="range"] { cursor: pointer; }
