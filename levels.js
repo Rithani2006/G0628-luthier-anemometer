@@ -509,3 +509,10 @@ function getRemainingLevelsCount() {
 function getLevelDifficultyLabel(levelNum) {
   return getLevelByNumber(levelNum).difficulty;
 }
+
+/**
+ * Returns true when all 4 workshop levels have been cleared.
+ */
+function isAllLevelsComplete() {
+  return getRemainingLevelsCount() === 0;
+}
