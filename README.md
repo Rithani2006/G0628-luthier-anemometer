@@ -94,3 +94,6 @@ Restore mechanical harmony across all four acoustic workshop chambers and unlock
 
 ## Progress Saving
 Progress, unlocked levels, best scores, and best times are saved automatically in browser `localStorage`.
+
+## Offline Playability
+Phaser 3 (`assets/phaser.min.js`) and the crest emblem (`assets/workshop-crest.svg`) are bundled locally so the game works completely offline.
