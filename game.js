@@ -1294,6 +1294,7 @@ GameScene.prototype.update = function (time, delta) {
       if (this.door.unlocked) {
         this.tryEnterDoor();
       } else {
+        soundFX.playError();
         this.cameras.main.shake(140, 0.004);
         this.showToast('Exit is locked! Complete all workshop puzzles first.', '#ff8e7e', 0xe05a47);
       }
