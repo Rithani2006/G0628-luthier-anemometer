@@ -72,3 +72,7 @@ Each level awards **1 to 3 brass stars** (maximum **12 stars**) based on complet
 - **CSS3** — Steampunk theme, responsive breakpoints, custom brass scrollbars
 - **JavaScript (ES5/Beginner-Friendly)** — Game logic, physics, Web Audio synthesis
 - **Phaser 3.80.1** — 2D game rendering, Arcade Physics, scenes, and particle effects
+
+## Browser Compatibility
+- Tested on **Google Chrome**, **Microsoft Edge**, and **Mozilla Firefox**.
+- Runs offline with zero external CDN dependencies (Phaser 3 is bundled inside `assets/phaser.min.js`).
