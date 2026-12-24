@@ -1139,3 +1139,5 @@ body {
 .hud-pill:hover { border-color: rgba(242, 201, 125, 0.85); }
 
 input[type="range"] { cursor: pointer; }
+
+.friction-pill { transition: border-color 0.2s ease, box-shadow 0.2s ease; }
