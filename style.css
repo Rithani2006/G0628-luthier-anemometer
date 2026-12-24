@@ -1058,3 +1058,13 @@ body {
   transform: translateY(-2px);
   border-color: var(--brass-light);
 }
+
+.nudge-btn,
+.tension-btn {
+  transition: background 0.12s ease, transform 0.1s ease;
+}
+
+.nudge-btn:active,
+.tension-btn:active {
+  transform: scale(0.95);
+}
