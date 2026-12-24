@@ -1092,3 +1092,12 @@ body {
 .machine-controls-panel {
   scroll-behavior: smooth;
 }
+
+.mini-close-btn {
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.mini-close-btn:hover {
+  background: rgba(242, 201, 125, 0.22);
+  color: #ffffff;
+}
