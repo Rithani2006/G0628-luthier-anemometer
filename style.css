@@ -1085,3 +1085,10 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Smooth scrolling inside panels and modals */
+.steampunk-panel,
+.hud-gauges-panel,
+.machine-controls-panel {
+  scroll-behavior: smooth;
+}
