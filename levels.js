@@ -444,3 +444,11 @@ function getBestLevelTime(levelNum) {
   var data = loadProgress();
   return data.bestTimes[levelNum] !== undefined ? data.bestTimes[levelNum] : null;
 }
+
+/**
+ * Returns true if the given level number is currently unlocked.
+ */
+function isLevelUnlocked(levelNum) {
+  var data = loadProgress();
+  return levelNum >= 1 && levelNum <= data.unlockedLevel;
+}
