@@ -460,3 +460,13 @@ function isLevelCompleted(levelNum) {
   var data = loadProgress();
   return data.completedLevels.indexOf(levelNum) !== -1;
 }
+
+/**
+ * Finds and returns the level configuration object for a given level number.
+ */
+function getLevelByNumber(levelNum) {
+  for (var i = 0; i < WORKSHOP_LEVELS.length; i++) {
+    if (WORKSHOP_LEVELS[i].number === levelNum) return WORKSHOP_LEVELS[i];
+  }
+  return WORKSHOP_LEVELS[0];
+}
