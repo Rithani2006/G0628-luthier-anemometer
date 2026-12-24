@@ -8,3 +8,5 @@ All notable changes to this project are documented in this file.
 - Rotating cup anemometers, live SVG analog gauges, friction modes, and musical strings.
 - Title screen progress badge, 3-star rating system, and Victory Screen total stars.
 - Added ARIA labels, keyboard focus rings, touch controls, and reduced-motion support.
+- Procedural Web Audio API sound effects and ambient clockwork soundtrack.
+- Added keyboard shortcuts: `R` restart, `M` mute/unmute, and `ESC` pause.
